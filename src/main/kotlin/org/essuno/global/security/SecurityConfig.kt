@@ -51,7 +51,8 @@ class SecurityConfig(
                 .authorizeHttpRequests {
                     it
                             .requestMatchers(
-                                    "/api/**"
+                                    "/api/**",
+                                "/images/**"
                             ).permitAll()
                             .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
                             .anyRequest().authenticated()
