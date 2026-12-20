@@ -1,6 +1,5 @@
 package org.essuno.domain.product.service
 
-import org.essuno.domain.product.dto.ProductItem
 import org.essuno.domain.product.dto.ProductListItem
 import org.essuno.domain.product.dto.ProductListView
 import org.essuno.domain.product.repository.CategoryRepository
